@@ -1,0 +1,50 @@
+{
+    "10001": {
+        "DescriptionID": "Task_10001_Desc",
+        "Difficulty": 1,
+        "ID": 10001,
+        "RealmID": 1,
+        "SkillID": 0,
+        "TitleID": "Task_10001"
+    },
+    "10002": {
+        "DescriptionID": "Task_10002_Desc",
+        "Difficulty": 1,
+        "ID": 10002,
+        "RealmID": 1,
+        "SkillID": 0,
+        "TitleID": "Task_10002"
+    },
+    "20001": {
+        "DescriptionID": "Task_20001_Desc",
+        "Difficulty": 1,
+        "ID": 20001,
+        "RealmID": 2,
+        "SkillID": 0,
+        "TitleID": "Task_20001"
+    },
+    "20002": {
+        "DescriptionID": "Task_20002_Desc",
+        "Difficulty": 1,
+        "ID": 20002,
+        "RealmID": 2,
+        "SkillID": 0,
+        "TitleID": "Task_20002"
+    },
+    "30001": {
+        "DescriptionID": "Task_30001_Desc",
+        "Difficulty": 1,
+        "ID": 30001,
+        "RealmID": 3,
+        "SkillID": 0,
+        "TitleID": "Task_30001"
+    },
+    "30002": {
+        "DescriptionID": "Task_30002_Desc",
+        "Difficulty": 1,
+        "ID": 30002,
+        "RealmID": 3,
+        "SkillID": 0,
+        "TitleID": "Task_30002"
+    }
+}

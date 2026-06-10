@@ -1,0 +1,14 @@
+﻿source:
+  # 遊戲資料
+  - Quest.xlsx
+  - Language.xlsx
+merge:
+exclude:
+output: output
+tag: BCS
+autoKey: true
+lineOfTag: 1
+lineOfName: 3
+lineOfNote: 4
+lineOfField: 2
+lineOfData: 5

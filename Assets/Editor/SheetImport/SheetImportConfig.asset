@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 551d57e803f199d4bbcb5cd02acde662, type: 3}
+  m_Name: SheetImportConfig
+  m_EditorClassIdentifier:
+  gamedataFolder: gamedata
+  codeOutputFolder: Assets/Script/SheetCode
+  jsonOutputFolder: Assets/Resources/SheetData
+  buildTag: BC
+  tables:
+  - tableName: Quest
+    spreadsheetId: 1Tf2n1VJnXJfNVsX0iiiF93iXY9WEf0zXnIC9wlCN95s
+    overrideUrl:
+    lastDownloadedAt:
+  - tableName: Language
+    spreadsheetId: 1cA5ucEiT17hngGpbFwK26sh5tj3i_5oItWPPUoEkwMk
+    overrideUrl:
+    lastDownloadedAt:
