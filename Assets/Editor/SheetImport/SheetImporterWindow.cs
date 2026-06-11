@@ -234,6 +234,8 @@ namespace DailyPlan.EditorTools
 
             CopyOutput(Path.Combine(outputDir, "codeCs"), _config.codeOutputFolder, "*.cs");
             CopyOutput(Path.Combine(outputDir, "json"), _config.jsonOutputFolder, "*.json");
+            if (!string.IsNullOrWhiteSpace(_config.serverJsonFolder))
+                CopyOutput(Path.Combine(outputDir, "json"), _config.serverJsonFolder, "*.json");
             Directory.Delete(outputDir, true);
             return true;
         }

@@ -23,6 +23,9 @@ namespace DailyPlan.EditorTools
         [Tooltip("產生的 JSON 複製到這裡（Resources 下，執行期用 Resources.Load 讀）")]
         public string jsonOutputFolder = "Assets/Resources/SheetData";
 
+        [Tooltip("JSON 同步給本地 server 的資料夾（留空則不同步）")]
+        public string serverJsonFolder = "../server/data";
+
         [Header("sheeter")]
         [Tooltip("client 輸出標籤：B=共用 C=client S=server")]
         public string buildTag = "BC";

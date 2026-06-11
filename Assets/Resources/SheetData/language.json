@@ -1,26 +1,242 @@
 {
-    "Task_10001": {
-        "ID": "Task_10001",
-        "zh_tw": "跳繩{0}下"
+    "Quest_10001": {
+        "ID": "Quest_10001",
+        "zh_tw": "跳繩 30 下"
     },
-    "Task_10002": {
-        "ID": "Task_10002",
-        "zh_tw": "拉筋{0}分鐘"
+    "Quest_10001_Desc": {
+        "ID": "Quest_10001_Desc",
+        "zh_tw": "分組完成也可以，動起來最重要"
     },
-    "Task_20001": {
-        "ID": "Task_20001",
+    "Quest_10002": {
+        "ID": "Quest_10002",
+        "zh_tw": "拉筋 10 分鐘"
+    },
+    "Quest_10002_Desc": {
+        "ID": "Quest_10002_Desc",
+        "zh_tw": "伸展肩頸與腿後，喚醒身體"
+    },
+    "Quest_10003": {
+        "ID": "Quest_10003",
+        "zh_tw": "出門散步 15 分鐘"
+    },
+    "Quest_10003_Desc": {
+        "ID": "Quest_10003_Desc",
+        "zh_tw": "出門走走，曬曬太陽"
+    },
+    "Quest_10004": {
+        "ID": "Quest_10004",
+        "zh_tw": "傳訊息關心一位朋友"
+    },
+    "Quest_10004_Desc": {
+        "ID": "Quest_10004_Desc",
+        "zh_tw": "主動聯繫，維繫感情"
+    },
+    "Quest_10005": {
+        "ID": "Quest_10005",
+        "zh_tw": "走 6,000 步"
+    },
+    "Quest_10005_Desc": {
+        "ID": "Quest_10005_Desc",
+        "zh_tw": "用手機或手錶記錄步數"
+    },
+    "Quest_10006": {
+        "ID": "Quest_10006",
+        "zh_tw": "運動 30 分鐘"
+    },
+    "Quest_10006_Desc": {
+        "ID": "Quest_10006_Desc",
+        "zh_tw": "任何讓你流汗的運動都算"
+    },
+    "Quest_10007": {
+        "ID": "Quest_10007",
+        "zh_tw": "打電話給家人"
+    },
+    "Quest_10007_Desc": {
+        "ID": "Quest_10007_Desc",
+        "zh_tw": "聽聽家人的聲音"
+    },
+    "Quest_10008": {
+        "ID": "Quest_10008",
+        "zh_tw": "深蹲 3 組、每組 15 下"
+    },
+    "Quest_10008_Desc": {
+        "ID": "Quest_10008_Desc",
+        "zh_tw": "組間休息 1 分鐘，量力而為"
+    },
+    "Quest_10009": {
+        "ID": "Quest_10009",
+        "zh_tw": "走 10,000 步"
+    },
+    "Quest_10009_Desc": {
+        "ID": "Quest_10009_Desc",
+        "zh_tw": "挑戰一萬步！"
+    },
+    "Quest_10010": {
+        "ID": "Quest_10010",
+        "zh_tw": "慢跑 30 分鐘"
+    },
+    "Quest_10010_Desc": {
+        "ID": "Quest_10010_Desc",
+        "zh_tw": "配速不重要，完成就是勝利"
+    },
+    "Quest_20001": {
+        "ID": "Quest_20001",
         "zh_tw": "餐後洗碗"
     },
-    "Task_20002": {
-        "ID": "Task_20002",
-        "zh_tw": "{0}房間拖地"
+    "Quest_20001_Desc": {
+        "ID": "Quest_20001_Desc",
+        "zh_tw": "吃完就洗，不堆積"
     },
-    "Task_30001": {
-        "ID": "Task_30001",
-        "zh_tw": "準時{0}起床"
+    "Quest_20002": {
+        "ID": "Quest_20002",
+        "zh_tw": "拖地一個房間"
     },
-    "Task_30002": {
-        "ID": "Task_30002",
-        "zh_tw": "準時{0}睡覺"
+    "Quest_20002_Desc": {
+        "ID": "Quest_20002_Desc",
+        "zh_tw": "選一個房間徹底拖乾淨"
+    },
+    "Quest_20003": {
+        "ID": "Quest_20003",
+        "zh_tw": "整理桌面 5 分鐘"
+    },
+    "Quest_20003_Desc": {
+        "ID": "Quest_20003_Desc",
+        "zh_tw": "給自己一個清爽的工作區"
+    },
+    "Quest_20004": {
+        "ID": "Quest_20004",
+        "zh_tw": "喝滿 1000 cc的水"
+    },
+    "Quest_20004_Desc": {
+        "ID": "Quest_20004_Desc",
+        "zh_tw": "隨時補充水分"
+    },
+    "Quest_20005": {
+        "ID": "Quest_20005",
+        "zh_tw": "冥想 10 分鐘"
+    },
+    "Quest_20005_Desc": {
+        "ID": "Quest_20005_Desc",
+        "zh_tw": "專注呼吸，放空思緒"
+    },
+    "Quest_20006": {
+        "ID": "Quest_20006",
+        "zh_tw": "寫一則感恩日記"
+    },
+    "Quest_20006_Desc": {
+        "ID": "Quest_20006_Desc",
+        "zh_tw": "記下今天值得感謝的一件事"
+    },
+    "Quest_20007": {
+        "ID": "Quest_20007",
+        "zh_tw": "午夜 12 點前就寢"
+    },
+    "Quest_20007_Desc": {
+        "ID": "Quest_20007_Desc",
+        "zh_tw": "早點休息，照顧自己"
+    },
+    "Quest_20008": {
+        "ID": "Quest_20008",
+        "zh_tw": "睡前一小時不滑手機"
+    },
+    "Quest_20008_Desc": {
+        "ID": "Quest_20008_Desc",
+        "zh_tw": "讓大腦慢慢放鬆"
+    },
+    "Quest_20009": {
+        "ID": "Quest_20009",
+        "zh_tw": "整理一個抽屜或衣櫃"
+    },
+    "Quest_20009_Desc": {
+        "ID": "Quest_20009_Desc",
+        "zh_tw": "斷捨離，留下真正需要的"
+    },
+    "Quest_20010": {
+        "ID": "Quest_20010",
+        "zh_tw": "全天不喝含糖飲料"
+    },
+    "Quest_20010_Desc": {
+        "ID": "Quest_20010_Desc",
+        "zh_tw": "今天讓身體休息一下"
+    },
+    "Quest_30001": {
+        "ID": "Quest_30001",
+        "zh_tw": "閱讀 20 分鐘"
+    },
+    "Quest_30001_Desc": {
+        "ID": "Quest_30001_Desc",
+        "zh_tw": "任何書籍或長文都算"
+    },
+    "Quest_30002": {
+        "ID": "Quest_30002",
+        "zh_tw": "背 10 個英文單字"
+    },
+    "Quest_30002_Desc": {
+        "ID": "Quest_30002_Desc",
+        "zh_tw": "一天一點，累積詞彙量"
+    },
+    "Quest_30003": {
+        "ID": "Quest_30003",
+        "zh_tw": "畫一張小塗鴉"
+    },
+    "Quest_30003_Desc": {
+        "ID": "Quest_30003_Desc",
+        "zh_tw": "隨手畫，不求完美"
+    },
+    "Quest_30004": {
+        "ID": "Quest_30004",
+        "zh_tw": "聽一集 Podcast 並記一個重點"
+    },
+    "Quest_30004_Desc": {
+        "ID": "Quest_30004_Desc",
+        "zh_tw": "通勤時間也能成長"
+    },
+    "Quest_30005": {
+        "ID": "Quest_30005",
+        "zh_tw": "看一部教學影片並做筆記"
+    },
+    "Quest_30005_Desc": {
+        "ID": "Quest_30005_Desc",
+        "zh_tw": "學一個新知識點"
+    },
+    "Quest_30006": {
+        "ID": "Quest_30006",
+        "zh_tw": "練習一項技能 20 分鐘"
+    },
+    "Quest_30006_Desc": {
+        "ID": "Quest_30006_Desc",
+        "zh_tw": "樂器、語言、程式都可以"
+    },
+    "Quest_30007": {
+        "ID": "Quest_30007",
+        "zh_tw": "寫 300 字"
+    },
+    "Quest_30007_Desc": {
+        "ID": "Quest_30007_Desc",
+        "zh_tw": "日記、心得或創作皆可"
+    },
+    "Quest_30008": {
+        "ID": "Quest_30008",
+        "zh_tw": "嘗試一道新料理"
+    },
+    "Quest_30008_Desc": {
+        "ID": "Quest_30008_Desc",
+        "zh_tw": "跟著食譜做一道沒做過的菜"
+    },
+    "Quest_30009": {
+        "ID": "Quest_30009",
+        "zh_tw": "閱讀 60 分鐘"
+    },
+    "Quest_30009_Desc": {
+        "ID": "Quest_30009_Desc",
+        "zh_tw": "沉浸式深度閱讀"
+    },
+    "Quest_30010": {
+        "ID": "Quest_30010",
+        "zh_tw": "完成一個線上課程章節"
+    },
+    "Quest_30010_Desc": {
+        "ID": "Quest_30010_Desc",
+        "zh_tw": "持續推進你的課程"
     }
 }

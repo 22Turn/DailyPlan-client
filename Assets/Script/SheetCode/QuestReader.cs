@@ -27,7 +27,7 @@ namespace Sheeter
         [JsonProperty("Difficulty")]
         public Int32 Difficulty { get; set; }
         /// <summary>
-        /// 流水號
+        /// 王國ID+4碼流水號
         /// </summary>
         [JsonProperty("ID")]
         public Int32 ID { get; set; }

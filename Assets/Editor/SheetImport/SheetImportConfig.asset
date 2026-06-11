@@ -15,6 +15,7 @@ MonoBehaviour:
   gamedataFolder: gamedata
   codeOutputFolder: Assets/Script/SheetCode
   jsonOutputFolder: Assets/Resources/SheetData
+  serverJsonFolder: ../server/data
   buildTag: BC
   tables:
   - tableName: Quest
